@@ -1,0 +1,23 @@
+# Build directories
+build/
+cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# Compiled artifacts
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+# Editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
